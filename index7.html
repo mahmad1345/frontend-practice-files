@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Transition</title>
+    <style>
+        .container{
+            height: 50vh;
+            width: 40vw;
+            background-color: aquamarine;
+
+        }
+        .box{
+            width: 10vw;
+            height: 8vh;
+            background-color: blue;
+            transition-property:transform;
+            transition-duration: 5s;
+            transition-delay: 1s;
+            transition-timing-function:ease-in-out ;
+        }
+        .translate{
+            transform:translateX(80%) translateY(92%);
+            /* background-color: blueviolet; */
+        }
+    </style>
+</head>
+<body>
+        <div class="container">
+            <div class="box translate">
+                i am box.
+            </div>
+        </div>
+</body>
+</html>
